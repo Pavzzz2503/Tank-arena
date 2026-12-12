@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tank Arena</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hud.css">
+<link rel="stylesheet" href="css/menus.css">
+<link rel="stylesheet" href="css/techtree.css">
+<link rel="stylesheet" href="css/wiki.css">
+<link rel="stylesheet" href="css/cartoon.css">
+</head><body>
+<canvas id="c"></canvas><div id="auto"><button id="afire" type="button"><b>Auto</b>fire</button><button id="aspin" type="button"><b>Auto</b>spin</button></div><div id="autost"></div><div id="fps">-- fps</div><div id="up"></div><div id="cls"></div>
+<div id="adm"><button id="ab">Admin</button><div id="ap"><select id="at"><option value="me">Give to: me</option><option value="all">Give to: all bots</option><option value="spec">Give to: spectated bot</option></select><button id="ae">End round</button><button id="ar">Reset to Basic</button><button id="sg">Spectate bots</button><input id="ax" type="number" value="1000"><button id="ag">Give XP</button><div><button data-x="100">+100</button><button data-x="1000">+1k</button><button data-x="10000">+10k</button><button data-x="100000">+100k</button></div></div></div>
+<div id="sp"><b id="spn"></b><button id="spp">&#9664;</button><button id="spnx">&#9654;</button><button id="spl">Leader</button><button id="spx">Exit</button></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="boil" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence id="boilT" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div id="ov"><div id="mbg"></div><div id="mshp"></div><div id="mfx"></div><div class="card"><h1 id="t">Tank <span>Arena</span></h1><div class="stats" id="st"><b id="st1">0<small>Score</small></b><b id="st2">1<small>Level</small></b></div><p id="s"></p><button id="go">Play</button><button id="bm" class="back" style="display:none">Back to menu</button>
+<div id="mm" class="mv"><div class="mrow"><button id="pl" class="big">Play</button><button id="stb" class="sq" aria-label="Settings" title="Settings">&#9881;</button></div><div class="mrow"><button id="wkb0" class="wide">Wiki</button><button id="clb" class="sq" aria-label="Changelog" title="Changelog">&#128220;</button></div><div class="mrow"><button id="olb" class="wide">Play Online</button></div></div>
+<div id="mo" class="mv"><h2>Play Online</h2><label class="sl">Your name<input type="text" id="onm" maxlength="12" placeholder="Player" autocomplete="off"></label><label class="sl" id="osv0">Server address<input type="text" id="osv" placeholder="my-game.onrender.com" autocomplete="off"></label><div id="ost"></div><button id="ojoin" class="mc">Join</button><button class="back">Back</button></div>
+<div id="mq" class="mv"><h2>Choose a mode</h2><button class="mc" id="mc2" data-m="2"><b class="mi">Infestation</b><small>Team up against the boss</small></button><button class="mc" id="mc1" data-m="1"><b class="mi"><i>Ver</i><u>sus</u></b><small>Red vs Blue team battle</small></button><button class="mc" id="mc0" data-m="0"><b class="mi"><i>Free</i> <u>for</u> <i>all</i></b><small>Everyone for themselves</small></button><div class="row"><button id="wb">Watch bots</button><button id="tst" data-m="3">1v1 test room</button></div><button class="back">Back</button></div>
+<div id="ms" class="mv"><h2>Settings</h2><label class="sl">SFX volume <b id="sfv"></b><input type="range" id="sfx" min="0" max="100" step="1"></label><button class="back">Back</button></div>
+<div id="mcl" class="mv"><h2>Changelog</h2><div id="clg"></div><button class="back">Back</button></div>
+<div id="ver"></div></div></div>
+<div id="tree"></div>
+<div id="wk"><div id="wkh"><b>Wiki</b><div id="wkt"></div><button id="wkx">Close</button></div><div id="wkb"></div></div><div id="toast"></div>
+<script src="js/core.js"></script>
+<script src="js/data/tuning.js"></script>
+<script src="js/data/classes.js"></script>
+<script src="js/data/blurbs.js"></script>
+<script src="js/data/changelog.js"></script>
+<script src="js/data/art.js"></script>
+<script src="js/data/tips.js"></script>
+<script src="js/data/roles.js"></script>
+<script src="js/data/maze.js"></script>
+<script src="js/data/world.js"></script>
+<script src="js/state.js"></script>
+<script src="js/game/rules.js"></script>
+<script src="js/game/shield.js"></script>
+<script src="js/data/sfxdata.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game/teams.js"></script>
+<script src="js/game/round.js"></script>
+<script src="js/game/entities.js"></script>
+<script src="js/game/weapons.js"></script>
+<script src="js/game/ai.js"></script>
+<script src="js/game/nav.js"></script>
+<script src="js/game/boss.js"></script>
+<script src="js/game/extras.js"></script>
+<script src="js/game/step.js"></script>
+<script src="js/render/tanks.js"></script>
+<script src="js/render/icons.js"></script>
+<script src="js/render/scene.js"></script>
+<script src="js/ui/panels.js"></script>
+<script src="js/ui/duel.js"></script>
+<script src="js/ui/techtree.js"></script>
+<script src="js/ui/wiki.js"></script>
+<script src="js/ui/menu.js"></script>
+<script src="js/input.js"></script>
+<script src="js/net.js"></script>
+<script src="js/main.js"></script>
+</body></html>

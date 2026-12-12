@@ -1,0 +1,11 @@
+/* Tech tree screen (#tree) */
+#tree{position:fixed;inset:0;display:none;z-index:6;background:rgba(10,10,14,.95);color:#fff;overflow:auto;padding:calc(env(safe-area-inset-top,0px) + 12px) 14px 24px;touch-action:pan-y}
+:is(#tree,#wkb) .th{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:18px}
+:is(#tree,#wkb) .th button{padding:6px 14px;border:0;border-radius:8px;background:var(--acc);color:#fff;font:700 13px system-ui,sans-serif}
+:is(#tree,#wkb) .tr{margin-bottom:12px}:is(#tree,#wkb) .tl{font:700 12px system-ui,sans-serif;opacity:.7;margin-bottom:4px}
+:is(#tree,#wkb) .tn{display:flex;flex-wrap:wrap;gap:6px}
+:is(#tree,#wkb) .nd{width:92px;background:rgba(255,255,255,.07);border-radius:10px;padding:6px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;font:600 12px system-ui,sans-serif;text-align:center;border:2px solid transparent;opacity:.5}
+:is(#tree,#wkb) .nd img{width:52px;height:52px}:is(#tree,#wkb) .nd span{font-weight:400;font-size:9px;opacity:.8}
+:is(#tree,#wkb) .nd.path{opacity:1;border-color:#5b8def}:is(#tree,#wkb) .nd.av{opacity:1;border-color:#7bdc7b}:is(#tree,#wkb) .nd.cur{opacity:1;border-color:var(--acc);background:rgba(0,178,225,.25)}
+#tree{touch-action:pan-x pan-y}:is(#tree,#wkb) .tw{position:relative}:is(#tree,#wkb) .tw svg{position:absolute;left:0;top:0;pointer-events:none}:is(#tree,#wkb) .tc{position:absolute;font:700 12px system-ui,sans-serif;opacity:.7}:is(#tree,#wkb) .tw .nd{position:absolute;box-sizing:border-box}
+:is(#tree,#wkb) .nd.sel{opacity:1;border-color:#ffd166;background:rgba(255,209,102,.22)}:is(#tree,#wkb) .nd.anc{opacity:1;border-color:#ffd166}:is(#tree,#wkb) .nd.chd{opacity:1;border-color:#7bdc7b}:is(#tree,#wkb) .nd.dim{opacity:.22}:is(#tree,#wkb) .ti{font:600 12px system-ui,sans-serif;margin-bottom:8px;opacity:.9}:is(#tree,#wkb) .nd{cursor:pointer}

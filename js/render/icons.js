@@ -1,0 +1,4 @@
+/* RENDER/ICONS: class icons for menus */
+const ICN={},BCOL={mship:'#ff7ab8',clean:'#ffe600',clean2:'#ffe600',fbost:'#3c3c42',cloak:'#c9ccd4',infest:'#c25bd0',infected:'#c25bd0',hive:'#d45fd0'}; // bosses are drawn in their in-game colors
+function icon(c){if(ICN[c])return ICN[c];const e=document.createElement('canvas');e.width=e.height=84;const o=X;X=e.getContext('2d');X.lineWidth=2;X.strokeStyle='rgba(0,0,0,.35)';
+ const t={x:42,y:42,r:14,ang:-1.5708,cls:c,sa:.5,gr:[],col:BCOL[c]||'#00b2e1'};drawGun(t);if(CL[c].tur&&CL[c].tbelow)turret(t,false);if(CL[c].teeth)teeth(t);if(CL[c].hive)hiveBack(t);X.fillStyle=t.col;if(CL[c].tread)body(t);else if(CL[c].tri)poly(42,42,14*CL[c].tri,3,t.ang);else if(CL[c].sq)poly(42,42,14*CL[c].sq,4,t.ang+Math.PI/4);else{X.beginPath();X.arc(42,42,14,0,TAU);X.fill();X.stroke()}if(CL[c].scar)scars(t);if(CL[c].hive)hiveMouth(t);if(CL[c].tur)turret(t,true);X=o;return ICN[c]=e.toDataURL()}

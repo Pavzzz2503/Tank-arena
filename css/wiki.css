@@ -1,0 +1,21 @@
+/* Wiki overlay (tabs: Tanks, Tech tree, Mechanics, Achievements) + achievement toast */
+#wk{position:fixed;inset:0;display:none;flex-direction:column;z-index:7;background:#0a0a0e;color:#fff;font:500 13px system-ui,sans-serif}
+#wkh{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 10px) 14px 8px;border-bottom:1px solid rgba(255,255,255,.12)}
+#wkh>b{font-size:18px}#wkt{display:flex;gap:4px;flex:1;overflow-x:auto}
+#wkh button{padding:6px 12px;border:0;border-radius:8px;background:rgba(255,255,255,.1);color:#fff;font:700 13px system-ui,sans-serif;white-space:nowrap}
+#wkh button{border-radius:20px}#wkh button.on,#wkh #wkx{background:var(--acc)}
+#wkb{flex:1;overflow:auto;padding:12px 14px 28px;position:relative}
+#wkb h3{margin:14px 0 6px;font-size:14px}#wkb p{margin:4px 0;line-height:1.45;opacity:.9;max-width:640px}
+.wkl{display:flex;gap:14px;align-items:flex-start}.wklist{width:150px;flex:none;max-height:100%;overflow:auto}
+.wklist .lv{font:700 11px system-ui,sans-serif;opacity:.6;margin:8px 0 2px}.wklist button{display:flex;align-items:center;gap:6px;width:100%;text-align:left;padding:3px 5px;margin:1px 0;border:0;border-radius:6px;background:transparent;color:#fff;font:600 12px system-ui,sans-serif}
+.wklist button.on{background:rgba(0,178,225,.3)}.wklist img{width:26px;height:26px}
+.wkd{flex:1;min-width:0}.wkd .big{display:flex;gap:12px;align-items:center}.wkd .big img{width:84px;height:84px}.wkd .big b{font-size:20px}
+.wkd table{border-collapse:collapse;margin:8px 0}.wkd td{padding:3px 12px 3px 0}.wkd td:first-child{opacity:.65}
+.wkd .chip{display:inline-block;margin:2px 4px 2px 0;padding:3px 8px;border-radius:12px;background:rgba(255,255,255,.1);font-weight:600;font-size:12px;cursor:pointer}
+.wkd .tag{display:inline-block;margin:2px 4px 2px 0;padding:3px 8px;border-radius:12px;background:rgba(255,209,102,.18);font-size:12px}
+.ach{display:flex;gap:10px;align-items:center;padding:8px 10px;margin:5px 0;border-radius:10px;background:rgba(255,255,255,.06);max-width:560px;opacity:.55}
+.ach.ok{opacity:1;background:rgba(255,209,102,.16)}.ach i{font-style:normal;font-size:22px;width:30px;text-align:center}.ach b{display:block}.ach span{opacity:.8;font-size:12px}
+.achbar{height:8px;border-radius:5px;background:rgba(255,255,255,.12);max-width:560px;margin:6px 0 10px}.achbar div{height:100%;border-radius:5px;background:#ffd166}
+#toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 14px);transform:translate(-50%,-140%);transition:transform .35s;z-index:9;background:rgba(20,20,26,.96);color:#fff;border:2px solid #ffd166;border-radius:12px;padding:8px 16px;font:600 13px system-ui,sans-serif;pointer-events:none;text-align:center}
+#toast.show{transform:translate(-50%,0)}#toast small{display:block;font-weight:400;opacity:.8}
+@media(max-width:560px){.wklist{width:112px}.wkd .big img{width:64px;height:64px}}
